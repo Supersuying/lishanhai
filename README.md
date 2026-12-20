@@ -71,7 +71,9 @@ python3 -m http.server 8000
 ```
 index.html              入口
 assets/
-  css/                  样式（基础版式 + 场景与组件）
+  css/
+    base.css            基础版式：色板、字体、通用组件
+    app.css             场景与页面级样式
   js/                   按加载顺序拆分的模块
     core.js             全局状态、存档、路由、音效与音乐、主线场景
     studio.js           外壳画台、内壳、记忆卡
@@ -103,7 +105,15 @@ assets/
     narration-policy.js 旁白策略
     film-music.js       序章配乐
     voice.js            语音接口（预留）
-  img/                  场景、立绘、插画
+  img/
+    bg/                 旧版背景图（封面、铺面、画台）
+    scene/              场景插画与闪回图
+      roles/            角色立绘
+      fb/               回忆与闪回插图
+      scene/            剧情场景
+      walk/             主角行走帧
+      prop/             陈设与道具
+      palette/          釉色与材质贴图
   audio/                背景音乐与旁白
   video/                序章短片
   fonts/                本地字体

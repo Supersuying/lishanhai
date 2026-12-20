@@ -161,9 +161,9 @@
     var wrap = document.createElement('div');
     wrap.className = 'gm';
     wrap.innerHTML =
-      '<div class="gm-scene" style="background-image:url(assets/v8/img/shop_pano.webp)"></div>' +
+      '<div class="gm-scene" style="background-image:url(assets/img/scene/shop_pano.webp)"></div>' +
       '<div class="gm-veil"></div>' +
-      '<img class="gm-fig" src="assets/v8/img/' + g.role + '" alt="">' +
+      '<img class="gm-fig" src="assets/img/scene/' + g.role + '" alt="">' +
       '<div class="gm-card" id="gmCard"></div>';
 
     document.body.appendChild(wrap);

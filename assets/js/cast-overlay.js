@@ -28,9 +28,9 @@
 
   /* ---------- 1. 旧背景含人物 → 换成无人空景 ---------- */
   var BG_SWAP = {
-    'assets/v5/img/shop.webp': 'assets/v8/img/bg_shop_night_empty.webp',
-    'assets/v5/img/rack.webp': 'assets/v8/img/bg_rack_empty.webp',
-    'assets/v5/img/sew.webp': 'assets/v8/img/bg_sew_empty.webp'
+    'assets/img/bg/shop.webp': 'assets/img/scene/bg_shop_night_empty.webp',
+    'assets/img/bg/rack.webp': 'assets/img/scene/bg_rack_empty.webp',
+    'assets/img/bg/sew.webp': 'assets/img/scene/bg_sew_empty.webp'
   };
   function healHost(host) {
     if (!host || !host.querySelectorAll) return;
@@ -165,17 +165,17 @@
 
   /* 立绘表（与立绘模块一致；其立绘表为闭包内变量，此处镜像一份） */
   window.__V10Cast = {
-    '小翎':   { src: 'assets/v8/img/roles/xiaoling.webp',    s: 0.84 },
-    '你':     { src: 'assets/v8/img/roles/hero_woman.webp',  s: 1.00 },
-    '阿蚝伯': { src: 'assets/v8/img/roles/ahaobo.webp',      s: 0.98 },
-    '绣娘':   { src: 'assets/v8/img/roles/xiuniang.webp',    s: 0.96 },
-    '陈阿婆': { src: 'assets/v8/img/roles/chenapo.webp',     s: 0.93 },
-    '林向北': { src: 'assets/v8/img/roles/linxiangbei.webp', s: 1.00 },
-    '曲海生': { src: 'assets/v8/img/roles/quhaisheng.webp',  s: 1.03 },
-    '爸爸':   { src: 'assets/v8/img/roles/baba.webp',        s: 1.03 },
-    '小翎爸爸': { src: 'assets/v8/img/roles/baba.webp',      s: 1.03 },
-    '儿子':   { src: 'assets/v8/img/roles/son.webp',         s: 1.02 },
-    '爷爷':   { src: 'assets/v8/img/roles/yeye.webp',        s: 0.98 }
+    '小翎':   { src: 'assets/img/scene/roles/xiaoling.webp',    s: 0.84 },
+    '你':     { src: 'assets/img/scene/roles/hero_woman.webp',  s: 1.00 },
+    '阿蚝伯': { src: 'assets/img/scene/roles/ahaobo.webp',      s: 0.98 },
+    '绣娘':   { src: 'assets/img/scene/roles/xiuniang.webp',    s: 0.96 },
+    '陈阿婆': { src: 'assets/img/scene/roles/chenapo.webp',     s: 0.93 },
+    '林向北': { src: 'assets/img/scene/roles/linxiangbei.webp', s: 1.00 },
+    '曲海生': { src: 'assets/img/scene/roles/quhaisheng.webp',  s: 1.03 },
+    '爸爸':   { src: 'assets/img/scene/roles/baba.webp',        s: 1.03 },
+    '小翎爸爸': { src: 'assets/img/scene/roles/baba.webp',      s: 1.03 },
+    '儿子':   { src: 'assets/img/scene/roles/son.webp',         s: 1.02 },
+    '爷爷':   { src: 'assets/img/scene/roles/yeye.webp',        s: 0.98 }
   };
   function roleSrc(spk) {
     var c = window.__V10Cast && window.__V10Cast[spk];

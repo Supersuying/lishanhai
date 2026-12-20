@@ -21,8 +21,8 @@
 
   var s = document.createElement('style'); s.textContent = css; document.head.appendChild(s);
 
-  var SRC_NOSUN = 'assets/v8/img/shell_sun_nosun.webp';
-  var SRC_SUN = 'assets/v8/img/shell_sun.webp';
+  var SRC_NOSUN = 'assets/img/scene/shell_sun_nosun.webp';
+  var SRC_SUN = 'assets/img/scene/shell_sun.webp';
 
   function stepKey() {
     var I = S.inner;
@@ -46,7 +46,7 @@
     if (S.inner.pearl > 0 && S.inner.pearl < 1) S.inner.pearl = 0;
 
     var step = stepKey();
-    var SRC_BLANK = 'assets/v8/img/shell_sun_blank.webp';
+    var SRC_BLANK = 'assets/img/scene/shell_sun_blank.webp';
 
     $('#scr-inner').innerHTML =
       '<div class="craft" id="iCraft">' +

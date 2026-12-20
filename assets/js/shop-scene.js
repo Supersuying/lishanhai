@@ -8,7 +8,7 @@
     + '.v10vp{position:absolute;inset:0;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;background:#20342e;}'
     + '.v10vp::-webkit-scrollbar{display:none;}'
     + '.v10world{position:relative;width:200%;height:100%;flex:0 0 auto;}'
-    + '.v10bg{position:absolute;inset:0;background:url("assets/v8/img/shop_pano.webp") center/cover no-repeat;'
+    + '.v10bg{position:absolute;inset:0;background:url("assets/img/scene/shop_pano.webp") center/cover no-repeat;'
     + 'transform:translateZ(0);}'
     + '.v10bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,34,30,.16),rgba(20,34,30,0) 30%,rgba(16,28,24,.35));}'
     + '.v10floor{position:absolute;left:0;right:0;bottom:0;height:46%;cursor:pointer;}'
@@ -100,7 +100,7 @@
         '<div class="v10world" id="v10world">' +
           '<div class="v10bg"></div>' +
           '<div class="v10floor" id="v10floor"></div>' +
-          '<div class="v10hero idle" id="v10hero" role="img" aria-label="掌柜" style="background-image:url(' + ((S.heroSex === 'f') ? 'assets/v8/img/walk/walk_f.webp' : 'assets/v8/img/walk/walk_m.webp') + ')"></div>' +
+          '<div class="v10hero idle" id="v10hero" role="img" aria-label="掌柜" style="background-image:url(' + ((S.heroSex === 'f') ? 'assets/img/scene/walk/walk_f.webp' : 'assets/img/scene/walk/walk_m.webp') + ')"></div>' +
           '<button class="v10hot" type="button" id="h10win" style="left:78%;top:38%;">窗边</button>' +
           '<button class="v10hot" type="button" id="h10shelf" style="left:20%;top:36%;">木架</button>' +
           '<button class="v10hot" type="button" id="h10door" style="left:50%;top:44%;">门口</button>' +

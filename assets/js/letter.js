@@ -4,9 +4,9 @@
 'use strict';
 
 (function () {
-  var DIR = 'assets/v8/img/v9h/';
-  var SRC_BLANK = 'assets/v8/img/shell_sun_blank.webp';
-  var SRC_NOSUN = 'assets/v8/img/shell_sun_nosun.webp';
+  var DIR = 'assets/img/scene/palette/';
+  var SRC_BLANK = 'assets/img/scene/shell_sun_blank.webp';
+  var SRC_NOSUN = 'assets/img/scene/shell_sun_nosun.webp';
   // 照灯层只带“太阳本体 + 霞晕”（透明底），叠在玩家自己涂出的三色层上，而不是换一整张成品图
   var SRC_SUN = DIR + 'sunrise.webp';
 
@@ -410,7 +410,7 @@
     if (!row) return;
     if (!row.querySelector('#swNote')) return;
     ['swGift', 'swKeep', 'swNote'].forEach(tagBtn);
-    /* 阶段 11：删除“怎么选，都会记下你偏的那一门”的循环提示（只清不插） */
+    /* 删除“怎么选，都会记下你偏的那一门”的循环提示（只清不插） */
     var tips = document.querySelectorAll('.sw-attrtip');
     for (var ti = 0; ti < tips.length; ti++) {
       if (tips[ti].parentNode) tips[ti].parentNode.removeChild(tips[ti]);

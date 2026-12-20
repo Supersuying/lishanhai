@@ -100,7 +100,7 @@
 
     el.innerHTML =
       '<div class="scene" id="s3Scene">' +
-        '<img class="bg" src="assets/v8/img/scene_stair.webp" alt="">' +
+        '<img class="bg" src="assets/img/scene/scene_stair.webp" alt="">' +
         '<div class="shade top"></div>' +
         '<div class="goal" id="s3Goal">故事 ·《第七道石阶》</div>' +
         '<div class="tapwrap" id="s3Tap" hidden></div>' +
@@ -172,7 +172,7 @@
     if (!el.innerHTML || ep.done) {
       el.innerHTML =
         '<div class="scene">' +
-          '<img class="bg" src="assets/v8/img/shell_stair.webp" alt="">' +
+          '<img class="bg" src="assets/img/scene/shell_stair.webp" alt="">' +
           '<div class="shade top"></div>' +
           '<div class="goal" id="st3Goal">《第七道石阶》</div>' +
           '<div class="tapwrap" id="st3Tap" hidden></div>' +

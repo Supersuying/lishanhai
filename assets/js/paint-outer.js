@@ -109,9 +109,9 @@
 
 /* ---------------- 新画台 ---------------- */
 var V8_SCENE = {
-  prologue: { src: 'assets/v8/img/shell_sun_nosun.webp', blank: 'assets/v8/img/shell_sun_blank.webp', fade: 'assets/v8/img/shell_sun_blank_fade.webp', title: '为小翎画一枚银滩日出' },
-  liubai: { src: 'assets/v8/img/shell_mountain.webp', blank: 'assets/v8/img/shell_mountain_blank.webp', fade: 'assets/v8/img/shell_mountain_blank_fade.webp', title: '为绣娘画一枚《岠嵎山影》' },
-  stair: { src: 'assets/v8/img/shell_stair.webp', blank: 'assets/v8/img/shell_stair_blank.webp', fade: 'assets/v8/img/shell_stair_blank_fade.webp', title: '为陈阿婆画一枚《第七道石阶》' }
+  prologue: { src: 'assets/img/scene/shell_sun_nosun.webp', blank: 'assets/img/scene/shell_sun_blank.webp', fade: 'assets/img/scene/shell_sun_blank_fade.webp', title: '为小翎画一枚银滩日出' },
+  liubai: { src: 'assets/img/scene/shell_mountain.webp', blank: 'assets/img/scene/shell_mountain_blank.webp', fade: 'assets/img/scene/shell_mountain_blank_fade.webp', title: '为绣娘画一枚《岠嵎山影》' },
+  stair: { src: 'assets/img/scene/shell_stair.webp', blank: 'assets/img/scene/shell_stair_blank.webp', fade: 'assets/img/scene/shell_stair_blank_fade.webp', title: '为陈阿婆画一枚《第七道石阶》' }
 };
 var V8_MOOD = [
   { k: 'dawn', n: '晨光', f: 'none', veil: 0 },

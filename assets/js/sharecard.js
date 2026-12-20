@@ -18,8 +18,8 @@
   /* 预加载成品壳画（供记忆卡使用） */
   window.V8IMGS = window.V8IMGS || {};
   (function () {
-    var a = new Image(); a.src = 'assets/v8/img/shell_sun.webp'; V8IMGS.sun = a;
-    var b = new Image(); b.src = 'assets/v8/img/shell_mountain.webp'; V8IMGS.mountain = b;
+    var a = new Image(); a.src = 'assets/img/scene/shell_sun.webp'; V8IMGS.sun = a;
+    var b = new Image(); b.src = 'assets/img/scene/shell_mountain.webp'; V8IMGS.mountain = b;
   })();
 
   /* ---------- 故事签画布 ---------- */
@@ -133,7 +133,7 @@
       var e = S.ep1 || {};
       return {
         title: '留白', teller: '绣娘', theme: '岠嵎山',
-        img: 'assets/v8/img/shell_mountain.webp',
+        img: 'assets/img/scene/shell_mountain.webp',
         line: e.endingId === 'stitch'
           ? '海留了空，浪声都进来了。这一枚，她带回去挂在绣架旁。'
           : '山不用绣完，也能有光。这一枚，她留在窗边。',
@@ -145,7 +145,7 @@
       var t = { unfinished: '没画完的那道', together: '一起数', forever: '永远差一级', passed: '潮水过去了' };
       return {
         title: '第七道石阶', teller: '陈阿婆', theme: '潮汐石阶',
-        img: 'assets/v8/img/shell_stair.webp',
+        img: 'assets/img/scene/shell_stair.webp',
         line: '水到第七道，他就回来。她数了四十年——' + (t[e.endingId] || ''),
         seal: '念'
       };
@@ -154,7 +154,7 @@
       var e = S.ep4 || {};
       return {
         title: '两半的网', teller: '林向北', theme: '对船',
-        img: 'assets/v8/img/shell_sun.webp',
+        img: 'assets/img/scene/shell_sun.webp',
         line: e.endingId === 'half'
           ? '他说，那网还得有人接。我告诉他，我不恨他了。'
           : e.endingId === 'side'

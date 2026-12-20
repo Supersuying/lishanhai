@@ -19,7 +19,7 @@
     + '.v10b-fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:32px;text-align:center;color:#EFE2C6;z-index:9;}'
     + '.v10b-fallback p{font-size:14px;line-height:1.95;letter-spacing:1px;color:rgba(239,226,198,.86);max-width:19em;margin:0;}'
     + '.v10b-fallback button{min-height:46px;padding:0 26px;border-radius:12px;border:1px solid rgba(232,194,122,.5);background:rgba(232,194,122,.92);color:#22343A;font-size:15px;letter-spacing:2px;font-weight:700;}'
-    /* ---- 补网结（阶段 11 重做） ---- */
+    /* ---- 补网结（重做） ---- */
     + '.net-knot.loose{background:rgba(232,194,122,.16)!important;border:1px dashed rgba(232,194,122,.72)!important;color:#F4D28C!important;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;}'
     + '.net-knot.loose .nl-wave{position:absolute;inset:-6px;border-radius:50%;border:1px dashed rgba(232,194,122,.32);pointer-events:none;}'
     + '.net-knot.loose span{font-size:9px;letter-spacing:0;line-height:1;}'

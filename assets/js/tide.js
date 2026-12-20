@@ -81,7 +81,7 @@
   }
 
   /* 解锁：接待完阿蚝伯与绣娘两位之后
-     阶段 11 修复：兼容 S.ep1.completed / v.int.epN / met.seen.epN 三套标记，
+     修复：兼容 S.ep1.completed / v.int.epN / met.seen.epN 三套标记，
      避免旧存档“已接待完却仍锁着”。 */
   function guestDone(k) {
     if (!S) return false;

@@ -4,7 +4,7 @@
 'use strict';
 (function () {
 
-  var BGM_SRC = 'assets/v7/audio/bgm_shop.mp3';
+  var BGM_SRC = 'assets/audio/bgm_shop.mp3';
   var TARGET = 0.34;
   var bgm = null;
   var fadeIv = null;

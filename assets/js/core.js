@@ -4,8 +4,8 @@
    ========================================================= */
 'use strict';
 
-var IMG = 'assets/v5/img/';
-var AUD = 'assets/v7/audio/';
+var IMG = 'assets/img/bg/';
+var AUD = 'assets/audio/';
 var $ = function (s, r) { return (r || document).querySelector(s); };
 var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]); }); };
@@ -449,8 +449,8 @@ var Film = {
     var el = $('#film');
     Music.stop();
     el.innerHTML =
-      '<video id="pv" playsinline webkit-playsinline x5-playsinline preload="metadata" poster="assets/v7/video/poster.webp">' +
-        '<source src="assets/v7/video/prologue.mp4" type="video/mp4">' +
+      '<video id="pv" playsinline webkit-playsinline x5-playsinline preload="metadata" poster="assets/video/poster.webp">' +
+        '<source src="assets/video/prologue.mp4" type="video/mp4">' +
       '</video>' +
       '<button class="film-skip" type="button" id="filmSkip">跳过序章</button>' +
       '<div class="film-tip">序章 · 带一片海回家</div>';
@@ -503,7 +503,7 @@ function renderStory() {
   }
   el.innerHTML =
     '<div class="scene" id="stScene">' +
-      '<img class="bg" src="assets/v8/img/scene/scene_door.webp" alt="" draggable="false">' +
+      '<img class="bg" src="assets/img/scene/scene/scene_door.webp" alt="" draggable="false">' +
       '<div class="shade top"></div>' +
       '<div class="notepaper" id="stNote" hidden>' +
         '<div class="np-head">案上的纸条</div>' +
@@ -512,7 +512,7 @@ function renderStory() {
       '<div class="tapwrap" id="stTap"></div>' +
       '<div class="dlg"><div class="dlg-box"></div></div>' +
     '</div>';
-  /* 阶段 11：开场故事插图随情节推进（门口 → 柜台 → 案上壳与纸条） */
+  /* 开场故事插图随情节推进（门口 → 柜台 → 案上壳与纸条） */
   var STORY1_BG = ['scene_door', 'scene_door', 'scene_xiaoling', 'scene_xiaoling', 'scene_xiaoling',
     'scene_shell_note', 'scene_shell_note', 'scene_shell_note', 'scene_shell_note', 'scene_xiaoling', 'scene_xiaoling'];
   runLines(el, STORY1, {
@@ -523,7 +523,7 @@ function renderStory() {
       var key = STORY1_BG[i] || 'scene_door';
       var bgEl = el.querySelector('.scene img.bg');
       if (bgEl) {
-        var want = 'assets/v8/img/scene/' + key + '.webp';
+        var want = 'assets/img/scene/scene/' + key + '.webp';
         if (bgEl.getAttribute('src') !== want) {
           bgEl.style.transition = 'opacity .5s ease';
           bgEl.style.opacity = '0';
@@ -791,7 +791,7 @@ function thumbHTML(kind, mode, pic) {
   var isLb = (mode === 'liubai');
   var MAP = { sun: 'shell_sun', mountain: 'shell_mountain', stair: 'shell_stair' };
   var file = MAP[pic] || (isLb ? 'shell_mountain' : 'shell_sun');
-  var path = 'assets/v8/img/' + file + '.webp';
+  var path = 'assets/img/scene/' + file + '.webp';
   var src = isLb ? S.ep1 : (kind === 'inner' ? null : S.outer);
   var seal = (src && src.seal) ? '<span class="ethseal">' + esc(src.seal) + '</span>' : '';
   return '<div class="ethumb"><img src="' + path + '" alt="" style="left:4%;top:5%;width:92%;height:88%;border-radius:8px;object-fit:cover;">' + seal + '</div>';
@@ -872,11 +872,11 @@ function renderGiving() {
   var scene = $('#gvScene');
   runLines(scene, gvLines(), {
     scenes: {
-      3: { src: 'assets/v8/img/scene_baba_shell.webp', cast: false },
-      4: 'assets/v5/img/sea.webp',
-      16: { src: 'assets/v8/img/scene_night_sea.webp', cast: false },
-      24: 'assets/v5/img/sea.webp',
-      26: 'assets/v5/img/sea.webp'
+      3: { src: 'assets/img/scene/scene_baba_shell.webp', cast: false },
+      4: 'assets/img/bg/sea.webp',
+      16: { src: 'assets/img/scene/scene_night_sea.webp', cast: false },
+      24: 'assets/img/bg/sea.webp',
+      26: 'assets/img/bg/sea.webp'
     },
     onLine: function (i) {
       var gs0 = $('#gvShell');
@@ -901,16 +901,16 @@ function renderGiving() {
    ------------------------------------------------------ */
 function ilSlides() {
   var wipe = (typeof S !== 'undefined' && S && S.heroSex === 'f')
-    ? 'assets/v8/img/il_wipe.webp'
-    : 'assets/v8/img/il_wipe_m.webp';
+    ? 'assets/img/scene/il_wipe.webp'
+    : 'assets/img/scene/il_wipe_m.webp';
   return [
     { bg: 'shop.webp', cap: '那晚以后，我没有急着回城。', dim: .35 },
     { bg: 'rack.webp', cap: '我跟阿蚝伯认壳，跟绣娘认颜色。', dim: .28, thumbs: ['outer', 'outer', 'outer'] },
     { src: wipe, cap: '把爷爷的旧案台，擦了一遍又一遍。', dim: .2 },
-    { src: 'assets/v8/img/il_practice.webp', cap: '春去，秋来。案头的练习，摞了一沓。', dim: .26, season: true },
-    { src: 'assets/v8/img/il_grandpa.webp', cap: '', dim: .48, key: true, spk: '爷爷', line: '铺子老了。你想怎么开，就怎么开。' },
-    { src: 'assets/v8/img/il_sign.webp', cap: '旧木牌翻过来，重新上了漆。墨还没干。', dim: .16 },
-    { src: 'assets/v8/img/il_open.webp', cap: '', dim: .55, sign: true }
+    { src: 'assets/img/scene/il_practice.webp', cap: '春去，秋来。案头的练习，摞了一沓。', dim: .26, season: true },
+    { src: 'assets/img/scene/il_grandpa.webp', cap: '', dim: .48, key: true, spk: '爷爷', line: '铺子老了。你想怎么开，就怎么开。' },
+    { src: 'assets/img/scene/il_sign.webp', cap: '旧木牌翻过来，重新上了漆。墨还没干。', dim: .16 },
+    { src: 'assets/img/scene/il_open.webp', cap: '', dim: .55, sign: true }
   ];
 }
 function renderInterlude() {
@@ -950,7 +950,7 @@ function renderInterlude() {
     }
     if (s.season) ex.classList.add('season-' + (i % 2 ? 'autumn' : 'spring'));
     if (s.key) {
-      ex.innerHTML = '<div class="il-key"><img src="assets/v8/img/prop/key.webp" alt="铺子的旧铜钥匙" draggable="false"></div>' +
+      ex.innerHTML = '<div class="il-key"><img src="assets/img/scene/prop/key.webp" alt="铺子的旧铜钥匙" draggable="false"></div>' +
         '<div class="il-dlg"><div class="dlg-spk">' + esc(s.spk) + '</div><div class="dlg-line">' + esc(s.line) + '</div></div>';
       Snd.gift();
     }

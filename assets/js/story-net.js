@@ -7,7 +7,7 @@
   var css = ''
     + '.net-wrap{position:absolute;inset:0;background:rgba(8,20,24,.55);display:flex;flex-direction:column;align-items:center;justify-content:center;}'
     + '.net-board{position:relative;width:86%;max-width:420px;aspect-ratio:1/1;'
-    + 'background:url("assets/v8/img/scene_net.webp") center/cover no-repeat;border-radius:14px;'
+    + 'background:url("assets/img/scene/scene_net.webp") center/cover no-repeat;border-radius:14px;'
     + 'box-shadow:0 18px 44px rgba(0,0,0,.5),0 0 0 1px rgba(232,194,122,.22);}'
     + '.net-knot{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;'
     + 'border:2px solid rgba(232,214,180,.5);background:rgba(20,34,38,.35);display:flex;align-items:center;justify-content:center;'
@@ -128,7 +128,7 @@
     var el = document.getElementById('scr-story4');
     el.innerHTML =
       '<div class="scene">' +
-        '<img class="bg" src="assets/v8/img/scene_net.webp" alt="">' +
+        '<img class="bg" src="assets/img/scene/scene_net.webp" alt="">' +
         '<div class="shade top"></div>' +
         '<div class="goal">故事 ·《两半的网》</div>' +
         '<div class="tapwrap" hidden></div>' +
@@ -159,7 +159,7 @@
     });
   }
 
-  /* ---------- 接网（阶段 11 重做：看松紧 → 穿扣 → 收紧） ---------- */
+  /* ---------- 接网（重做：看松紧 → 穿扣 → 收紧） ---------- */
   function renderNetGame() {
     var el = document.getElementById('scr-netGame');
     /* 3 处断线（松紧不同，必须先解最松的）+ 3 个扣眼 */
@@ -254,7 +254,7 @@
     var el = document.getElementById('scr-netEnd');
     el.innerHTML =
       '<div class="scene">' +
-        '<img class="bg" src="assets/v8/img/scene_net.webp" alt="">' +
+        '<img class="bg" src="assets/img/scene/scene_net.webp" alt="">' +
         '<div class="shade top"></div>' +
         '<div class="goal" id="netGoal">这半张网，怎么办？</div>' +
         '<div class="tapwrap" hidden></div>' +

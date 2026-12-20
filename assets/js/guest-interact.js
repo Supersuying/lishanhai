@@ -124,7 +124,7 @@
       '</div>';
     int.appendChild(box);
     wrap.appendChild(int);
-    /* 阶段 12：故事分段读完、选项出现后，才挂“动手试一试” */
+    /* 故事分段读完、选项出现后，才挂“动手试一试” */
     var card = wrap.querySelector('.gm-card') || wrap;
     function mountStart() {
       if (!card || card.querySelector('.v9g-start')) return;
@@ -253,7 +253,7 @@
                 pairs++; Snd.paper && Snd.paper();
                 prog.innerHTML = '对色 ' + pairs + ' / 3';
                 if (pairs === 3) {
-                  /* 阶段 12：对完色，顺手在壳上补一道提亮 */
+                  /* 对完色，顺手在壳上补一道提亮 */
                   var gl = document.createElement('i');
                   gl.className = 'v9g-glint';
                   gl.style.left = '50%';
@@ -408,7 +408,7 @@
         if (!sn.classList.contains('lit')) { V9.hint('先把灯照到这枚壳上'); return; }
         if (dot.classList.contains('on')) return;
         dot.classList.add('on'); Snd.tap && Snd.tap();
-        /* 阶段 11：点一处沟脊即读出一形（山 / 浪 / 日），不要求猜标准答案 */
+        /* 点一处沟脊即读出一形（山 / 浪 / 日），不要求猜标准答案 */
         sn.classList.add('read');
         var shape = ['山', '浪', '日'][Number(i)] || '形';
         var fbTxt = ['像一道山脊，慢慢往上走', '像退潮的浪，一层压一层', '像日头落在壳心，暖的'][Number(i)] || '壳纹自己长出来的';
@@ -420,7 +420,7 @@
         read++; Snd.chime && Snd.chime();
         prog.innerHTML = '辨形 ' + read + ' / 3';
         if (read === 3) {
-          /* 阶段 12：读形之后落三笔点睛，让“画壳”这一步看得见 */
+          /* 读形之后落三笔点睛，让“画壳”这一步看得见 */
           try {
             var sv = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
             sv.setAttribute('viewBox', '0 0 300 200');
@@ -723,7 +723,7 @@
     var sub = btn.querySelector('span');
     if (sub) sub.textContent = (who || '客人') + '在门外等着';
   }
-  /* 阶段 11：暴露给兜底层/自测，保证新客人入口不会因商店重绘而丢失 */
+  /* 暴露给兜底层/自测，保证新客人入口不会因商店重绘而丢失 */
   window.V9Extra = { open: openExtra, pending: pendingExtra, inject: injectExtra };
 
   var baseRender = window.renderShop;

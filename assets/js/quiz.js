@@ -5,7 +5,7 @@
 
 (function () {
   var css = ''
-    + '.qz{position:absolute;inset:0;display:flex;flex-direction:column;background:linear-gradient(180deg,rgba(8,22,26,.80),rgba(8,22,26,.94)),url("assets/v5/img/shop.webp") center/cover no-repeat;}'+ '#scr-quiz .replay-btn{display:none;}'
+    + '.qz{position:absolute;inset:0;display:flex;flex-direction:column;background:linear-gradient(180deg,rgba(8,22,26,.80),rgba(8,22,26,.94)),url("assets/img/bg/shop.webp") center/cover no-repeat;}'+ '#scr-quiz .replay-btn{display:none;}'
     + '.qz-top{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 8px;}'
     + '.qz-top h3{margin:0;font-size:16px;letter-spacing:3px;color:#F6EEDC;font-weight:600;}'
     + '.qz-tag{font-size:12px;color:#E8C27A;border:1px solid rgba(232,194,122,.4);border-radius:999px;padding:3px 10px;}'

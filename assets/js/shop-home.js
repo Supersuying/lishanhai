@@ -6,7 +6,7 @@
 (function () {
   var css = ''
     + '.v9shop{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;background:#20342e;}'
-    + '.v9inner{position:relative;min-height:138vh;display:flex;flex-direction:column;background:url("assets/v8/img/shop_daylight.webp") center/cover no-repeat;}'
+    + '.v9inner{position:relative;min-height:138vh;display:flex;flex-direction:column;background:url("assets/img/scene/shop_daylight.webp") center/cover no-repeat;}'
     + '.v9hot{position:absolute;z-index:3;width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,244,220,.75);'
     + 'background:rgba(20,40,36,.42);color:#FFF6E4;font-size:11px;letter-spacing:1px;display:flex;align-items:center;justify-content:center;'
     + 'opacity:.9;animation:v9pulse 2.4s ease-in-out infinite;}'
@@ -108,7 +108,7 @@
           '<button type="button" id="v9Ledger">故事簿<br><b>' + (S.ledger || []).length + '</b></button>' +
           '<button type="button" id="v9Restart">重来</button>' +
         '</div>' +
-      '<img class="v9hero" id="v9Hero" src="assets/v8/img/hero_stand.webp" alt="掌柜" draggable="false">' +
+      '<img class="v9hero" id="v9Hero" src="assets/img/scene/hero_stand.webp" alt="掌柜" draggable="false">' +
       '<div class="v9bubble" id="v9Bubble"></div>' +
       '<button class="v9hot" type="button" id="hotWindow" style="left:80%;top:19%;">窗边</button>' +
       '<button class="v9hot" type="button" id="hotShelf" style="left:5%;top:21%;">木架</button>' +

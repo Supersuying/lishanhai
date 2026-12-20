@@ -149,7 +149,7 @@
     var v = v9();
     if (v.staminaOut) {
       v.staminaOut = false;
-      /* 阶段 12：拾壳结算不回补体力，保持本次消耗，让玩家看到变化；
+      /* 拾壳结算不回补体力，保持本次消耗，让玩家看到变化；
          之后每小时自然回 1 点（上限 3）。陈设只给“每件每局一次”的额外回补。 */
       if (stamina() < MAX && !v.staminaReady) v.staminaReady = Date.now() + REST_MS;
       var bonus = decorRestore();

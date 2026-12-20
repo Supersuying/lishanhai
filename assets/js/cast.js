@@ -7,21 +7,21 @@
   /* ---------- 一、人物立绘表 ---------- */
   function heroImg() {
     return (S.heroSex === 'f')
-      ? 'assets/v8/img/roles/hero_woman.webp'
-      : 'assets/v8/img/roles/hero_fig.webp';
+      ? 'assets/img/scene/roles/hero_woman.webp'
+      : 'assets/img/scene/roles/hero_fig.webp';
   }
   var CAST = {
-    '小翎':   { src: 'assets/v8/img/roles/xiaoling.webp',    s: 0.84 },
-    '你':     { src: 'assets/v8/img/roles/hero_fig.webp',    s: 1.00, hero: true },
-    '阿蚝伯': { src: 'assets/v8/img/roles/ahaobo.webp',      s: 0.98 },
-    '绣娘':   { src: 'assets/v8/img/roles/xiuniang.webp',    s: 0.96 },
-    '陈阿婆': { src: 'assets/v8/img/roles/chenapo.webp',     s: 0.93 },
-    '林向北': { src: 'assets/v8/img/roles/linxiangbei.webp', s: 1.00 },
-    '曲海生': { src: 'assets/v8/img/roles/quhaisheng.webp',  s: 1.03 },
-    '爸爸':   { src: 'assets/v8/img/roles/baba.webp',        s: 1.03 },
-    '小翎爸爸': { src: 'assets/v8/img/roles/baba.webp',        s: 1.03 },
-    '儿子':   { src: 'assets/v8/img/roles/son.webp',         s: 1.02 },
-    '爷爷':   { src: 'assets/v8/img/roles/yeye.webp',        s: 0.98 }
+    '小翎':   { src: 'assets/img/scene/roles/xiaoling.webp',    s: 0.84 },
+    '你':     { src: 'assets/img/scene/roles/hero_fig.webp',    s: 1.00, hero: true },
+    '阿蚝伯': { src: 'assets/img/scene/roles/ahaobo.webp',      s: 0.98 },
+    '绣娘':   { src: 'assets/img/scene/roles/xiuniang.webp',    s: 0.96 },
+    '陈阿婆': { src: 'assets/img/scene/roles/chenapo.webp',     s: 0.93 },
+    '林向北': { src: 'assets/img/scene/roles/linxiangbei.webp', s: 1.00 },
+    '曲海生': { src: 'assets/img/scene/roles/quhaisheng.webp',  s: 1.03 },
+    '爸爸':   { src: 'assets/img/scene/roles/baba.webp',        s: 1.03 },
+    '小翎爸爸': { src: 'assets/img/scene/roles/baba.webp',        s: 1.03 },
+    '儿子':   { src: 'assets/img/scene/roles/son.webp',         s: 1.02 },
+    '爷爷':   { src: 'assets/img/scene/roles/yeye.webp',        s: 0.98 }
   };
 
   var css = [
@@ -201,9 +201,9 @@
   /* ---------- 四、背景切换 ---------- */
   /* 旧场景图里带有人物背影，会与固定立绘冲突；此处统一换成无人空景 */
   var BG_SWAP = {
-    'assets/v5/img/shop.webp': 'assets/v8/img/bg_shop_night_empty.webp',
-    'assets/v5/img/rack.webp': 'assets/v8/img/bg_rack_empty.webp',
-    'assets/v5/img/sew.webp':  'assets/v8/img/bg_sew_empty.webp'
+    'assets/img/bg/shop.webp': 'assets/img/scene/bg_shop_night_empty.webp',
+    'assets/img/bg/rack.webp': 'assets/img/scene/bg_rack_empty.webp',
+    'assets/img/bg/sew.webp':  'assets/img/scene/bg_sew_empty.webp'
   };
   function healBg(host) {
     var bgs = host.querySelectorAll('img.bg');
@@ -235,33 +235,33 @@
 
 
   /* ---------- 情节插图：按台词匹配（闪回时隐藏立绘） ---------- */
-  var FB = 'assets/v8/img/fb/';
+  var FB = 'assets/img/scene/fb/';
   var LINE_BG = [
     /* 《第七道石阶》 */
     { re: /^那年台风/,                          src: FB + 'fb_stair_typhoon.webp', cast: false },
     { re: /^后来队上的人说/,                    src: FB + 'fb_stair_typhoon.webp', cast: false },
-    { re: /^这四十年，我每年都去数/,            src: 'assets/v8/img/scene_stair.webp', cast: true },
+    { re: /^这四十年，我每年都去数/,            src: 'assets/img/scene/scene_stair.webp', cast: true },
     { re: /^妈。$/,                             src: FB + 'fb_stair_son.webp', cast: false },
     { re: /^我说过多少回了/,                    src: FB + 'fb_stair_son.webp', cast: false },
     { re: /^您天天去站/,                        src: FB + 'fb_stair_son.webp', cast: false },
     { re: /^我就是糊涂/,                        src: FB + 'fb_stair_son.webp', cast: false },
-    { re: /^我没糊涂/,                          src: 'assets/v8/img/scene_stair.webp', cast: true },
-    { re: /^……那我明天再来/,                    src: 'assets/v8/img/scene_stair.webp', cast: true },
-    { re: /^妈，走了/,                          src: 'assets/v8/img/scene_stair.webp', cast: true },
-    { re: /^我小时候，您抱着我数的/,            src: 'assets/v8/img/scene_stair.webp', cast: true },
+    { re: /^我没糊涂/,                          src: 'assets/img/scene/scene_stair.webp', cast: true },
+    { re: /^……那我明天再来/,                    src: 'assets/img/scene/scene_stair.webp', cast: true },
+    { re: /^妈，走了/,                          src: 'assets/img/scene/scene_stair.webp', cast: true },
+    { re: /^我小时候，您抱着我数的/,            src: 'assets/img/scene/scene_stair.webp', cast: true },
     { re: /^第二天，他没让她来/,                src: FB + 'fb_stair_filled.webp', cast: false },
-    { re: /^你还记得/,                          src: 'assets/v8/img/scene_stair.webp', cast: true },
-    { re: /^没了，我也陪您站一会儿/,            src: 'assets/v8/img/scene_stair.webp', cast: true },
+    { re: /^你还记得/,                          src: 'assets/img/scene/scene_stair.webp', cast: true },
+    { re: /^没了，我也陪您站一会儿/,            src: 'assets/img/scene/scene_stair.webp', cast: true },
     /* 《两半的网》 */
     { re: /^我爸是霞浦的/,                      src: FB + 'fb_net_boats.webp', cast: false },
     { re: /^一条船下网/,                        src: FB + 'fb_net_boats.webp', cast: false },
     { re: /^那时候，命是绑在一张网上的/,        src: FB + 'fb_net_boats.webp', cast: false },
     { re: /^后来散了/,                          src: FB + 'fb_net_boats.webp', cast: false },
     { re: /^等到第三网/,                        src: FB + 'fb_net_boats.webp', cast: false },
-    { re: /^他说，网眼一样大/,                  src: 'assets/v8/img/scene_net.webp', cast: true },
+    { re: /^他说，网眼一样大/,                  src: 'assets/img/scene/scene_net.webp', cast: true },
     { re: /^我爸的本子上记着/,                  src: FB + 'fb_net_bed.webp', cast: false },
     { re: /^他烧了半本/,                        src: FB + 'fb_net_bed.webp', cast: false },
-    { re: /^你这人……不急着问/,                  src: 'assets/v8/img/scene_net.webp', cast: true },
+    { re: /^你这人……不急着问/,                  src: 'assets/img/scene/scene_net.webp', cast: true },
     { re: /^那张网挂在了小铺墙上/,              src: FB + 'fb_net_wall.webp', cast: false },
     { re: /^那道缝一直在/,                      src: FB + 'fb_net_wall.webp', cast: false }
   ];
@@ -441,10 +441,10 @@
         '<div class="v8-picklabel">选一个你</div>' +
         '<div class="v8-pick">' +
           '<button type="button" class="v8-pk" data-sex="m">' +
-            '<img src="assets/v8/img/roles/hero_fig.webp" alt="男生">' +
+            '<img src="assets/img/scene/roles/hero_fig.webp" alt="男生">' +
             '<span>男生</span></button>' +
           '<button type="button" class="v8-pk" data-sex="f">' +
-            '<img src="assets/v8/img/roles/hero_woman.webp" alt="女生">' +
+            '<img src="assets/img/scene/roles/hero_woman.webp" alt="女生">' +
             '<span>女生</span></button>' +
         '</div>' +
         '<button type="button" id="v8GateGo">轻触，开始</button>' +

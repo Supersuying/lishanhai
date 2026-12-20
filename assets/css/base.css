@@ -24,7 +24,7 @@ img{display:block; max-width:100%;}
 
 .app{position:relative; width:min(100vw, 480px); height:100vh; height:100dvh; overflow:hidden; background:#0c2024;}
 @media (min-width:620px){
-  body{align-items:center; background:linear-gradient(rgba(5,17,21,.52), rgba(5,17,21,.80)), url("../v5/img/cover.webp") center/cover no-repeat;}
+  body{align-items:center; background:linear-gradient(rgba(5,17,21,.52), rgba(5,17,21,.80)), url("../img/bg/cover.webp") center/cover no-repeat;}
   .app{width:460px; height:min(100dvh, 920px); border-radius:26px; box-shadow:0 40px 110px rgba(0,0,0,.62), 0 0 0 1px rgba(255,240,210,.08);}
 }
 

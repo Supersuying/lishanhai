@@ -151,7 +151,7 @@
       Snd.paper && Snd.paper();
       V9.add({ eye: 1, ear: -1 });
       V9.hint('洗去重来 · 手更稳了（' + (how === 'oil' ? '灯油 −1' : '返工机会 −1') + '）');
-      /* 阶段 11：返工一律回到“迎光转壳”起点，保证三笔与照光全流程可继续 */
+      /* 返工一律回到“迎光转壳”起点，保证三笔与照光全流程可继续 */
       var p = S.outer.p8 = S.outer.p8 || {};
       p.step = 0; p.paint = 0; p.wash = 0; p.grind = 0; p.rev = false; delete p.t0;
       if (S.outer.strokes) S.outer.strokes = [];
@@ -195,7 +195,7 @@
       Snd.paper && Snd.paper();
       V9.add({ eye: 1, ear: -1 });
       V9.hint('静心返工 · 手更稳了（' + (how === 'oil' ? '灯油 −1' : '返工机会 −1') + '）');
-      /* 阶段 11：返工回到“湿布擦净”起点，打磨→叠彩→照光整条链重新可走 */
+      /* 返工回到“湿布擦净”起点，打磨→叠彩→照光整条链重新可走 */
       S.inner.clean = 0; S.inner.pearl = 0;
       S.inner.base = false; S.inner.main = false; S.inner.light = false; S.inner.done = false;
       S.inner.paint = { base: 0, main: 0, light: 0 };

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10262b">
+<meta name="description" content="蛎刻山海 · 潮汐小铺：今晚，给晚归的人画一片海。">
+<title>蛎刻山海 · 潮汐小铺</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23173D46'/%3E%3Ccircle cx='32' cy='34' r='13' fill='%23E8B35B'/%3E%3Cpath d='M20 30 q12 -12 24 0' stroke='%23FFF3D2' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/v5.css?v=1">
+<link rel="stylesheet" href="assets/css/v7.css?v=1">
+</head>
+<body>
+<main class="app" id="app">
+
+  <!-- 场 0 · 题名 -->
+  <section class="screen" id="scr-cover" aria-label="题名"></section>
+
+  <!-- 场 1 · 小铺里的托付 -->
+  <section class="screen" id="scr-story" aria-label="小铺里的托付"></section>
+
+  <!-- 场 2a · 阿蚝伯 -->
+  <section class="screen" id="scr-rack" aria-label="阿蚝伯"></section>
+
+  <!-- 场 2b · 外壳画台（序章 & 第一封故事共用） -->
+  <section class="screen" id="scr-outer" aria-label="外壳画台"></section>
+
+  <!-- 场 3 · 绣娘 -->
+  <section class="screen" id="scr-sew" aria-label="绣娘"></section>
+
+  <!-- 场 4 · 内壳 -->
+  <section class="screen" id="scr-inner" aria-label="内壳"></section>
+
+  <!-- 场 5 · 归港交画 -->
+  <section class="screen" id="scr-giving" aria-label="归港"></section>
+
+  <!-- 场 6 · 后来（过渡） -->
+  <section class="screen" id="scr-interlude" aria-label="后来"></section>
+
+  <!-- 场 7 · 潮汐壳画铺 -->
+  <section class="screen" id="scr-shop" aria-label="潮汐壳画铺"></section>
+
+  <!-- 退潮拾壳 -->
+  <section class="screen" id="scr-tide" aria-label="退潮拾壳"></section>
+
+  <!-- 第一封故事《留白》 -->
+  <section class="screen" id="scr-story2" aria-label="留白"></section>
+
+  <!-- 《留白》交画与结局 -->
+  <section class="screen" id="scr-libaiGive" aria-label="留白·交画"></section>
+
+  <!-- 潮汐记忆卡 -->
+  <section class="screen" id="scr-card" aria-label="潮汐记忆卡"></section>
+
+  <!-- 潮汐考（知识问答） -->
+  <section class="screen" id="scr-quiz" aria-label="潮汐考"></section>
+
+  <!-- 第二封故事《第七道石阶》 -->
+  <section class="screen" id="scr-story3" aria-label="第七道石阶"></section>
+  <section class="screen" id="scr-stairEnd" aria-label="第七道石阶·结局"></section>
+
+  <!-- 第三封故事《两半的网》 -->
+  <section class="screen" id="scr-story4" aria-label="两半的网"></section>
+  <section class="screen" id="scr-netGame" aria-label="接网"></section>
+  <section class="screen" id="scr-netEnd" aria-label="两半的网·结局"></section>
+
+  <!-- 序章影片 -->
+  <div class="overlay film" id="film" hidden></div>
+  <!-- 抽屉：关于本作 / 故事簿 -->
+  <div class="overlay sheet-wrap" id="sheet" hidden></div>
+  <!-- 通用弹层 -->
+  <div class="overlay modal" id="modal" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</main>
+<script src="assets/js/core.js?v=1"></script>
+<script src="assets/js/studio.js?v=1"></script>
+<script src="assets/js/paint-outer.js?v=1"></script>
+<script src="assets/js/quiz.js?v=1"></script>
+<script src="assets/js/story-stair.js?v=1"></script>
+<script src="assets/js/shop-decor.js?v=1"></script>
+<script src="assets/js/paint-inner.js?v=1"></script>
+<script src="assets/js/voice.js?v=1"></script>
+<script src="assets/js/story-net.js?v=1"></script>
+<script src="assets/js/sharecard.js?v=1"></script>
+<script src="assets/js/progress.js?v=1"></script>
+<script src="assets/js/shop-home.js?v=1"></script>
+<script src="assets/js/shop-scene.js?v=1"></script>
+<script src="assets/js/cast.js?v=1"></script>
+<script src="assets/js/guest.js?v=1"></script>
+<script src="assets/js/tide.js?v=1"></script>
+<script src="assets/js/safearea.js?v=1"></script>
+<script src="assets/js/attributes.js?v=1"></script>
+<script src="assets/js/guest-interact.js?v=1"></script>
+<script src="assets/js/rework.js?v=1"></script>
+<script src="assets/js/stamina.js?v=1"></script>
+<script src="assets/js/furnishings.js?v=1"></script>
+<script src="assets/js/journal.js?v=1"></script>
+<script src="assets/js/letter.js?v=1"></script>
+<script src="assets/js/cast-overlay.js?v=1"></script>
+<script src="assets/js/layout.js?v=1"></script>
+<script src="assets/js/narration-policy.js?v=1"></script>
+<script src="assets/js/narration-data.js?v=1"></script>
+<script src="assets/js/narration.js?v=1"></script>
+<script src="assets/js/film-music.js?v=1"></script>
+</body>
+</html>
